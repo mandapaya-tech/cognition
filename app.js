@@ -41,3 +41,5 @@ if(document.modelContext?.registerTool){
 document.querySelectorAll('[data-case-pick]').forEach(b=>b.addEventListener('click',()=>{showCase(b.dataset.casePick);document.getElementById('case-panel').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});document.getElementById('case-panel').focus({preventScroll:true});}));
 const openingFilm=document.getElementById('opening-film');
 if(openingFilm&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){openingFilm.autoplay=false;openingFilm.removeAttribute('autoplay');openingFilm.pause();}
+
+document.querySelectorAll('.vn-thumb').forEach(b=>b.addEventListener('click',()=>{const v=b.dataset.view,m=document.getElementById('vn-main');m.previousElementSibling.srcset='img/vision-node-'+v+'.webp';m.src='img/vision-node-'+v+'.png';m.alt=v==='front'?(document.documentElement.lang==='en'?'Vision Node, front view':'Vision Node, vista frontal'):(document.documentElement.lang==='en'?'Vision Node, three-quarter view':'Vision Node, vista en tres cuartos');document.querySelectorAll('.vn-thumb').forEach(t=>t.setAttribute('aria-pressed',String(t===b)));}));

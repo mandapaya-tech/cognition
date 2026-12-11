@@ -28,3 +28,7 @@
 @media(min-width:1101px){.robot-offers{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:1100px){.robot-offer.vision-node{grid-column:1/-1}}
 @media(max-width:560px){.vn-specs dl{grid-template-columns:1fr;gap:2px}.vn-specs dd{margin-bottom:8px}}
+.vn-download{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:10px 16px;border:1px solid var(--blue);border-radius:4px;color:var(--blue);font-weight:700;font-size:.92rem;text-decoration:none}
+.vn-download::before{content:"\2193";font-size:1rem}
+.vn-download:hover{background:var(--blue);color:#fff}
+.vn-download+.text-link{display:table}
